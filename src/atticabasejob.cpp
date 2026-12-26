@@ -13,10 +13,10 @@
 #include <QNetworkReply>
 #include <QTimer>
 
+#include "atticautils.h"
 #include "platformdependent.h"
 #include "platformdependent_v3.h"
 #include <attica_debug.h>
-#include <atticautils.h>
 
 using namespace Attica;
 
